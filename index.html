@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vishal Ahirwar — Graphic Designer, Video Editor, Motion Graphics & AI-assisted Visual Storyteller for digital brands." />
+  <meta name="keywords" content="Vishal Ahirwar, Graphic Designer, Video Editor, Motion Graphics, UI/UX Designer, AI Specialist, Portfolio" />
+  <title>Vishal Ahirwar — Visual Designer &amp; Motion Director</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="icon" href="assets/images/favicon.jpg" type="image/jpg" />
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+  <div class="page-bg-overlay" aria-hidden="true">
+    <img src="assets/images/hero-overlay-bg.jpg" alt="" />
+  </div>
+  <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Floating Futuristic Neon-Glass Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="logo">Vishal<span class="logo-dot">.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Toolkit</a></li>
+      <li><a href="#reels">Reels</a></li>
+      <li><a href="#ugc">UGC &amp; AI</a></li>
+      <li><a href="#posts">Posts</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">
+      <span>Hire Me</span>
+      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+  </nav>
+
+  <!-- 1. Hero Section: Centered Architectural Pure Black Layout -->
+  <header class="hero" id="home">
+    <video class="hero-video-bg" autoplay muted loop playsinline aria-hidden="true">
+      <source src="assets/videos/hero-bg.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="hero-lockup reveal-3d visible">
+      <span class="hero-name">Vishal</span>
+      <span class="portfolio-word">PORTFOLIO</span>
+    </div>
+
+    <div class="hero-visual reveal-3d visible">
+      <div class="creative-portrait-hub" id="profileStage">
+        <div class="portrait-overlay-backdrop" aria-hidden="true">
+          <img src="assets/images/hero-overlay-bg.jpg" alt="" />
+        </div>
+        <div class="orbit-ring" aria-hidden="true"></div>
+        <div class="orbit-ring inner" aria-hidden="true"></div>
+
+        <div class="portrait-frame">
+          <div class="portrait-frame-inner">
+            <img src="assets/images/vishal-profile.jpeg" alt="Vishal Ahirwar — Visual Designer and Motion Editor" />
+          </div>
+        </div>
+
+        <div class="hero-icon-node node-top-left liquid-glass">
+          <div class="node-ico"><i class="fa-solid fa-film"></i></div>
+          <div>
+            <small>Motion</small>
+            <strong>Reels &amp; VFX</strong>
+          </div>
+        </div>
+
+        <div class="hero-icon-node node-top-right liquid-glass">
+          <div class="node-ico"><i class="fa-solid fa-pen-nib"></i></div>
+          <div>
+            <small>Design</small>
+            <strong>Brand &amp; UI</strong>
+          </div>
+        </div>
+
+        <div class="hero-icon-node node-bottom-left liquid-glass">
+          <div class="node-ico"><i class="fa-solid fa-cube"></i></div>
+          <div>
+            <small>Visuals</small>
+            <strong>3D Depth</strong>
+          </div>
+        </div>
+
+        <div class="hero-icon-node node-bottom-right liquid-glass">
+          <div class="node-ico"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div>
+            <small>Workflow</small>
+            <strong>AI + Adobe</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-content reveal-3d visible">
+      <h1>Graphic Designer • <span class="gradient-text">Video Editor</span> • Motion Graphics • AI Specialist</h1>
+      <p class="hero-intro">
+        Creative Designer crafting high-retention video edits, kinetic motion graphics, brand identities, and AI-accelerated visual campaigns that make modern digital brands unforgettable.
+      </p>
+
+      <div class="btn-group">
+        <a href="#reels" class="btn-primary">
+          <span>Explore 3D Showcase</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1SPZQM-7gi18nLtuRnWAxptBmMsjN2N_X?usp=drive_link" target="_blank" rel="noopener" class="btn-secondary">
+          <i class="fa-brands fa-google-drive"></i>
+          <span>Full Drive Archive</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Services -->
+  <section class="section" id="services">
+    <div class="section-head centered reveal-3d">
+      <span class="section-tag">Services</span>
+      <h2 class="section-title">What I <span class="gradient-text">Build For Brands</span></h2>
+      <p class="section-subtitle">End-to-end creative deliverables structured for modern social algorithms, product launches, and brand growth.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card liquid-glass reveal-3d">
+        <div class="service-num">01 / MOTION</div>
+        <div class="service-icon"><i class="fa-solid fa-film"></i></div>
+        <h3>Motion Graphics &amp; Reels</h3>
+        <p>High-retention 9:16 reels, kinetic typography, speed-ramped promos, and 3D-styled title sequences.</p>
+        <ul class="service-tags">
+          <li>After Effects</li>
+          <li>Premiere Pro</li>
+          <li>SFX Sync</li>
+        </ul>
+      </article>
+
+      <article class="service-card liquid-glass reveal-3d">
+        <div class="service-num">02 / BRANDING</div>
+        <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+        <h3>Graphic &amp; Social Design</h3>
+        <p>Editorial Instagram carousels (1080×1350), campaign posters, thumbnails, and cohesive visual identities.</p>
+        <ul class="service-tags">
+          <li>Photoshop</li>
+          <li>Illustrator</li>
+          <li>Brand Kits</li>
+        </ul>
+      </article>
+
+      <article class="service-card liquid-glass reveal-3d">
+        <div class="service-num">03 / AI + UGC</div>
+        <div class="service-icon"><i class="fa-solid fa-wand-sparkles"></i></div>
+        <h3>UGC &amp; AI Video Ads</h3>
+        <p>Performance-driven product stories, AI-assisted visual concepts, and creator-style commercial edits.</p>
+        <ul class="service-tags">
+          <li>AI Storyboard</li>
+          <li>Hook Scripting</li>
+          <li>Color Grade</li>
+        </ul>
+      </article>
+
+      <article class="service-card liquid-glass reveal-3d">
+        <div class="service-num">04 / DIGITAL</div>
+        <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>UI/UX &amp; Creative Systems</h3>
+        <p>Clean landing interfaces, interactive prototypes, and reusable design templates in Figma.</p>
+        <ul class="service-tags">
+          <li>Figma</li>
+          <li>Prototyping</li>
+          <li>Design Systems</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. Skills & Software Toolkit -->
+  <section class="section" id="skills">
+    <div class="section-head centered reveal-3d">
+      <span class="section-tag">My Toolkit</span>
+      <h2 class="section-title"><span class="gradient-text">Skills</span> &amp; Software</h2>
+      <p class="section-subtitle">Industry-standard creative software paired with modern AI workflows for faster, sharper execution.</p>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/photoshop.png" alt="Adobe Photoshop" /></div>
+        <h3>Photoshop</h3>
+        <p>Photo Editing, Compositing &amp; Manipulation</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/illustrator.png" alt="Adobe Illustrator" /></div>
+        <h3>Illustrator</h3>
+        <p>Vector Art, Logotypes &amp; Brand Marks</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/premiere-pro.png" alt="Adobe Premiere Pro" /></div>
+        <h3>Premiere Pro</h3>
+        <p>Rhythmic Editing, Cuts &amp; Sound Mixing</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/after effects.png" alt="Adobe After Effects" /></div>
+        <h3>After Effects</h3>
+        <p>Motion Graphics, Kinetic Type &amp; VFX</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/figma.png" alt="Figma" /></div>
+        <h3>Figma</h3>
+        <p>UI/UX Design &amp; Interactive Prototyping</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/chatgpt-logo.png" alt="ChatGPT" /></div>
+        <h3>ChatGPT</h3>
+        <p>Creative Direction, Hooks &amp; Ideation</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/claude-logo.webp" alt="Claude" /></div>
+        <h3>Claude</h3>
+        <p>Concept Architecture &amp; Brand Copy</p>
+      </article>
+      <article class="skill-card liquid-glass reveal-3d" data-tilt>
+        <div class="skill-icon"><img class="tool-icon" src="assets/images/antigravity-logo.png" alt="Antigravity" /></div>
+        <h3>Antigravity</h3>
+        <p>AI-Assisted Production Workflows</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. 3D Slideshow: Motion Graphics Reels -->
+  <section class="work-section" id="reels">
+    <div class="carousel-header reveal-3d">
+      <div>
+        <span class="section-tag">3D Motion Showcase</span>
+        <h2 class="section-title"><span class="gradient-text">Motion Graphics</span> Reels</h2>
+        <p class="section-subtitle">Auto-playing 3D slideshow — use mouse wheel or drag to glide through slides smoothly.</p>
+      </div>
+      <div class="scroll-hint-pill liquid-glass">
+        <i class="fa-solid fa-computer-mouse"></i>
+        <span>Scroll / Drag</span>
+        <span class="slide-counter" data-3d-counter="reelStage">01 / 05</span>
+      </div>
+    </div>
+
+    <div class="stage-3d" id="reelStage" data-carousel-3d>
+      <article class="slide-3d" data-drive-id="1vEkdAul2O6EYp-d2F_D0BAoj_7Fsxoqm" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1vEkdAul2O6EYp-d2F_D0BAoj_7Fsxoqm&sz=w1000" alt="Motion Graphics Reel 01" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1qhuG3hON0AGf48yGf3jy7p4lrX7Atb7y" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1qhuG3hON0AGf48yGf3jy7p4lrX7Atb7y&sz=w1000" alt="Motion Graphics Reel 02" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1bFQb9iZDO8ii53tOVtLClZQkPrAFTkql" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1bFQb9iZDO8ii53tOVtLClZQkPrAFTkql&sz=w1000" alt="Motion Graphics Reel 03" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1ghPL-7me3VggANcITkxYCPqY53kp5R-F" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1ghPL-7me3VggANcITkxYCPqY53kp5R-F&sz=w1000" alt="Motion Graphics Reel 04" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1Y8Oyys8eZYEdJzxqwTWq7CxmMUKQq-po" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1Y8Oyys8eZYEdJzxqwTWq7CxmMUKQq-po&sz=w1000" alt="Motion Graphics Reel 05" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+    </div>
+    <div class="carousel-dots" data-3d-dots="reelStage"></div>
+  </section>
+
+  <!-- 5. 3D Slideshow: UGC & AI Videos -->
+  <section class="work-section" id="ugc">
+    <div class="carousel-header reveal-3d">
+      <div>
+        <span class="section-tag">Creator Content</span>
+        <h2 class="section-title"><span class="gradient-text">UGC &amp; AI</span> Videos</h2>
+        <p class="section-subtitle">Five 9:16 product, lifestyle, and AI-assisted video concepts built for short-form conversion.</p>
+      </div>
+      <div class="scroll-hint-pill liquid-glass">
+        <i class="fa-solid fa-computer-mouse"></i>
+        <span>Scroll / Drag</span>
+        <span class="slide-counter" data-3d-counter="ugcStage">01 / 05</span>
+      </div>
+    </div>
+
+    <div class="stage-3d" id="ugcStage" data-carousel-3d>
+      <article class="slide-3d" data-drive-id="1tdlY4p1kYHX0FVHn9IPvGaErMKa_5FaH" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1tdlY4p1kYHX0FVHn9IPvGaErMKa_5FaH&sz=w1000" alt="UGC & AI Video 01" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1-cYNRGsQxtsRY18-f835YezicerTNy9z" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1-cYNRGsQxtsRY18-f835YezicerTNy9z&sz=w1000" alt="UGC & AI Video 02" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1F5nAmBpb9ygMxuNH-ivkTRkCFPOdYtoB" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1F5nAmBpb9ygMxuNH-ivkTRkCFPOdYtoB&sz=w1000" alt="UGC & AI Video 03" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1fRNowYs47ctzzp26UKoQLjYJN6-ia7jc" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1fRNowYs47ctzzp26UKoQLjYJN6-ia7jc&sz=w1000" alt="UGC & AI Video 04" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+      <article class="slide-3d" data-drive-id="1ji8mQVfm19EPRTw-C6onGdOAArVQlk-V" data-media-type="video">
+        <div class="slide-media">
+          <img src="https://drive.google.com/thumbnail?id=1ji8mQVfm19EPRTw-C6onGdOAArVQlk-V&sz=w1000" alt="UGC & AI Video 05" loading="eager" />
+          <span class="video-play-badge" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </div>
+      </article>
+    </div>
+    <div class="carousel-dots" data-3d-dots="ugcStage"></div>
+  </section>
+
+  <!-- 6. 3D Slideshow: Creative Posts -->
+  <section class="work-section" id="posts">
+    <div class="carousel-header reveal-3d">
+      <div>
+        <span class="section-tag">Feed-Ready Visuals</span>
+        <h2 class="section-title">Creative <span class="gradient-text">Posts</span></h2>
+        <p class="section-subtitle">Ten original 1080 × 1350 portrait concepts exploring editorial typography, 3D objects, and brand campaigns.</p>
+      </div>
+      <div class="scroll-hint-pill liquid-glass">
+        <i class="fa-solid fa-computer-mouse"></i>
+        <span>Scroll / Drag</span>
+        <span class="slide-counter" data-3d-counter="postStage">01 / 10</span>
+      </div>
+    </div>
+
+    <div class="stage-3d portrait-stage" id="postStage" data-carousel-3d>
+      <article class="slide-3d" data-drive-id="1R5QgFQU58yHO47ad85phqe0BFeIWMNRf" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1R5QgFQU58yHO47ad85phqe0BFeIWMNRf&sz=w1000" alt="Creative Post 01" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1fZ1rd7REXvjcEP32FPwZ6wXmtXQxgWWK" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1fZ1rd7REXvjcEP32FPwZ6wXmtXQxgWWK&sz=w1000" alt="Creative Post 02" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1_dMvd0mIJpZKA0VKEBEjWr8TvxGdYppV" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1_dMvd0mIJpZKA0VKEBEjWr8TvxGdYppV&sz=w1000" alt="Creative Post 03" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1XGeDgBmasCMHUvktgVuZQfOTPqjuF202" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1XGeDgBmasCMHUvktgVuZQfOTPqjuF202&sz=w1000" alt="Creative Post 04" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1RMLv9r0aUEVkpjsi_vQGtxeAUisYtOLr" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1RMLv9r0aUEVkpjsi_vQGtxeAUisYtOLr&sz=w1000" alt="Creative Post 05" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1LpwSl9uHSANqepBzC4F0F1OUISRBfwjI" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1LpwSl9uHSANqepBzC4F0F1OUISRBfwjI&sz=w1000" alt="Creative Post 06" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1y9a79_cqi29Cn7ZjJclzxN1fgNCaHOYI" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1y9a79_cqi29Cn7ZjJclzxN1fgNCaHOYI&sz=w1000" alt="Creative Post 07" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1tJh4UymrgfPbhvun6IK777qHrsiffdM8" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1tJh4UymrgfPbhvun6IK777qHrsiffdM8&sz=w1000" alt="Creative Post 08" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1wZc3xlPOaAr30RtF_e43o-gWLGsT7gCe" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1wZc3xlPOaAr30RtF_e43o-gWLGsT7gCe&sz=w1000" alt="Creative Post 09" loading="eager" /></div></article>
+      <article class="slide-3d" data-drive-id="1jJMeppGhK_TkQUUIMcaqzLIrFxl0G-E_" data-media-type="image"><div class="slide-media"><img src="https://drive.google.com/thumbnail?id=1jJMeppGhK_TkQUUIMcaqzLIrFxl0G-E_&sz=w1000" alt="Creative Post 10" loading="eager" /></div></article>
+    </div>
+    <div class="carousel-dots" data-3d-dots="postStage"></div>
+  </section>
+
+  <!-- 7. Creative Process -->
+  <section class="section" id="process">
+    <div class="section-head centered reveal-3d">
+      <span class="section-tag">How I Work</span>
+      <h2 class="section-title">From Brief to <span class="gradient-text">Broadcast-Ready</span></h2>
+      <p class="section-subtitle">A structured 4-step studio pipeline ensuring fast turnarounds and zero guesswork.</p>
+    </div>
+
+    <div class="process-grid">
+      <article class="process-step liquid-glass reveal-3d">
+        <div class="process-step-num gradient-text">01</div>
+        <h3>Discovery &amp; Hook</h3>
+        <p>Understand your audience, brand tone, and engineer a thumb-stopping 2-second visual hook.</p>
+      </article>
+      <article class="process-step liquid-glass reveal-3d">
+        <div class="process-step-num gradient-text">02</div>
+        <h3>AI &amp; Styleframes</h3>
+        <p>Rapid moodboards, visual direction, and storyboard frames using AI + Figma before full production.</p>
+      </article>
+      <article class="process-step liquid-glass reveal-3d">
+        <div class="process-step-num gradient-text">03</div>
+        <h3>Design &amp; 3D Motion</h3>
+        <p>Craft crisp graphics, kinetic typography, smooth speed ramps, and layered depth transitions.</p>
+      </article>
+      <article class="process-step liquid-glass reveal-3d">
+        <div class="process-step-num gradient-text">04</div>
+        <h3>Sound, Grade &amp; Ship</h3>
+        <p>Beat-synced SFX, color grading, platform-safe exports (9:16, 4:5, 16:9), and final source delivery.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 8. Explore Full Portfolio CTA -->
+  <section class="section" id="work">
+    <div class="cta-wrapper liquid-glass reveal-3d">
+      <span class="section-tag">Complete Archive</span>
+      <h2 class="section-title">Explore My <span class="gradient-text">Full Work Drive</span></h2>
+      <p class="section-subtitle" style="margin: 0 auto 30px;">
+        Browse my complete collection of client campaigns, video edits, motion graphics, and UI/UX explorations in one organized folder.
+      </p>
+      <a href="https://drive.google.com/drive/folders/1SPZQM-7gi18nLtuRnWAxptBmMsjN2N_X?usp=drive_link" target="_blank" rel="noopener" class="btn-primary">
+        <span>See All Work on Google Drive</span>
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- 9. Direct Contact & Interactive WhatsApp Brief -->
+  <section class="section" id="contact">
+    <div class="contact-grid">
+      <div class="contact-info-card liquid-glass reveal-3d">
+        <div>
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Start Your Next <span class="gradient-text">Project</span></h2>
+          <p class="section-subtitle">Have a brand launch, reel campaign, or design need? Message me directly on WhatsApp or connect on social platforms.</p>
+        </div>
+
+        <div>
+          <a href="https://wa.me/919953538143" target="_blank" rel="noopener" class="whatsapp-btn">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Chat on WhatsApp (+91 99535 38143)</span>
+          </a>
+        </div>
+
+        <div>
+          <p style="font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-bottom: 12px;">FOLLOW &amp; PORTFOLIO LINKS</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/vishu_x99/" target="_blank" rel="noopener" class="social-link liquid-glass" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.behance.net/vishalahirwaar01" target="_blank" rel="noopener" class="social-link liquid-glass" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+            <a href="https://www.linkedin.com/in/vishalahirwaar99/" target="_blank" rel="noopener" class="social-link liquid-glass" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card liquid-glass reveal-3d">
+        <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 6px;">Quick Project Brief</h3>
+        <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 22px;">Fill this in and it will open a pre-filled WhatsApp message directly with Vishal.</p>
+
+        <form class="inquiry-form" id="inquiryForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="clientName">Your Name</label>
+              <input id="clientName" type="text" placeholder="e.g. Rahul Sharma" required />
+            </div>
+            <div class="field">
+              <label for="serviceType">Project Type</label>
+              <select id="serviceType">
+                <option value="Motion Graphics Reel">Motion Graphics Reel</option>
+                <option value="UGC / AI Video Ad">UGC / AI Video Ad</option>
+                <option value="Graphic & Social Posts">Graphic &amp; Social Posts</option>
+                <option value="UI/UX & Brand Identity">UI/UX &amp; Brand Identity</option>
+                <option value="Monthly Retainer">Monthly Retainer</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="projectDetails">Project Brief / Goal</label>
+            <textarea id="projectDetails" rows="4" placeholder="Tell me about your brand, deliverables, and timeline..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: fit-content;">
+            <span>Send Brief via WhatsApp</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal for Active 3D Slide Preview -->
+  <div class="preview-modal" id="previewModal" role="dialog" aria-modal="true" aria-label="Project preview">
+    <div class="preview-modal-card">
+      <button class="preview-close" id="previewClose" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+      <div id="previewModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo" style="margin-bottom: 10px;">Vishal<span class="logo-dot">.</span></a>
+        <p style="font-size: 0.88rem; color: var(--muted); max-width: 320px;">
+          Creative Graphic Designer, Video Editor, Motion Graphics &amp; AI Specialist crafting high-impact digital visuals.
+        </p>
+      </div>
+      <div>
+        <p style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; margin-bottom: 12px;">NAVIGATION</p>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Toolkit</a></li>
+          <li><a href="#reels">Motion Reels</a></li>
+          <li><a href="#posts">Creative Posts</a></li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; margin-bottom: 12px;">CONNECT</p>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/919953538143" target="_blank" rel="noopener">WhatsApp Direct</a></li>
+          <li><a href="https://www.instagram.com/vishu_x99/" target="_blank" rel="noopener">Instagram (@vishu_x99)</a></li>
+          <li><a href="https://www.behance.net/vishalahirwaar01" target="_blank" rel="noopener">Behance Portfolio</a></li>
+          <li><a href="https://drive.google.com/drive/folders/1SPZQM-7gi18nLtuRnWAxptBmMsjN2N_X?usp=drive_link" target="_blank" rel="noopener">Google Drive Archive</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 - 2027 Vishal. All Rights Reserved.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js?v=12"></script>
+</body>
+</html>
